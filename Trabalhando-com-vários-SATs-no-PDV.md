@@ -5,7 +5,7 @@
 <u>**Cenário 01:</u>**   
 A empresa utiliza dois aplicativos com um mesmo SAT, em um mesmo computador. Com isso ela tem dois executáveis (com "semáforo" realizado pelos aplicativos) onde o usuário faz a venda de determinados produtos pelo APLICATIVO_01 e, conforme o produto ou necessidade, executa “ALT-TAB” e faz a venda pelo APLICATIVO_02. Todo esse processo é realizado no mesmo SAT, que está plugado no computador com dois executáveis que instanciam em tempo de compilação (não dinamicamente) a mesma biblioteca, no mesmo PATH, com o mesmo arquivo de configuração.
 
-![Cenário 01](C:\temp\git_images\SATMulti01.png?raw=true "SATMulti01")    
+![Cenário 01](C:/temp/git_images/SATMulti01.png?raw=true "SATMulti01")    
 
   
 <u>**Cenário 02:</u>**  
