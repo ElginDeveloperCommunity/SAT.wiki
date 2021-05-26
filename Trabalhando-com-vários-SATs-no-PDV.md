@@ -61,5 +61,5 @@ Essas features também podem atender a cenários como:
 
 E lembre-se: Qualquer dúvida você pode entrar em contato conosco através do telefone 0800 703 0337 ou abrir um chamado online em https://elginbematech.com.br/chamado.
 
-Abraço e até a próxima,
-Elgin Developers Community  
+Abraço e até a próxima,  
+Equipe Elgin Developers Community  
