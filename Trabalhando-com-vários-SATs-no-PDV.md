@@ -5,10 +5,12 @@
 <u>**Cenário 01:</u>**   
 A empresa utiliza dois aplicativos com um mesmo SAT, em um mesmo computador. Com isso ela tem dois executáveis (com "semáforo" realizado pelos aplicativos) onde o usuário faz a venda de determinados produtos pelo APLICATIVO_01 e, conforme o produto ou necessidade, executa “ALT-TAB” e faz a venda pelo APLICATIVO_02. Todo esse processo é realizado no mesmo SAT, que está plugado no computador com dois executáveis que instanciam em tempo de compilação (não dinamicamente) a mesma biblioteca, no mesmo PATH, com o mesmo arquivo de configuração.
 
+![SATMulti01](https://user-images.githubusercontent.com/78883867/119704760-678d0400-be2e-11eb-838a-1b8c4a3f61e7.png)
   
 <u>**Cenário 02:</u>**  
 A empresa possui na máquina três executáveis e três SATs, cada um em uma porta USB da máquina. Cada executável carrega a biblioteca do seu respectivo SAT em diferentes paths, cada um com seu próprio arquivo de configuração.  Dependendo do produto dentro do estabelecimento, ele executa “ALT-TAB” e usa um aplicativo comercial específico para fazer a venda.
 
+![SATMulti02](https://user-images.githubusercontent.com/78883867/119704762-68259a80-be2e-11eb-9abd-55c2e9743652.png)
 
 ### Para comportar estes cenários, foram realizadas as seguintes alterações:
 * A biblioteca libera a porta do SAT após o envio de comandos;
