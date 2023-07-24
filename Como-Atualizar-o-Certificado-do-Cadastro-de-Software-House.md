@@ -4,11 +4,12 @@ O que precisa?
 
 Certificado digital da empresa (e-CNPJ), A1 ou A3.
 Possuir acesso à internet
+
 1 - Acesse o site ​[Sistema de Gestão e Retaguarda do SAT](https://satsp.fazenda.sp.gov.br/COMSAT/)– SGR-SAT e acesse como Software House
 
 ![image](https://github.com/ElginDeveloperCommunity/SAT/assets/19579349/b4c62f58-e8c6-4420-a1c2-1162eed5e598)
 
-2 - Acessar a função através do Menu “Software House", submenu "Cadastro da Empresa", opção "Alterar".
+2 - Acessar a função através do Menu “Software House", sub-menu "Cadastro da Empresa", opção "Alterar".
 
 ![image](https://github.com/ElginDeveloperCommunity/SAT/assets/19579349/2d8832dc-c313-44ce-8986-9d6c966a2a25)
 
