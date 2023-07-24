@@ -10,9 +10,13 @@ Possuir acesso à internet
 
 2 - Acessar a função através do Menu “Software House", submenu "Cadastro da Empresa", opção "Alterar".
 
+![image](https://github.com/ElginDeveloperCommunity/SAT/assets/19579349/2d8832dc-c313-44ce-8986-9d6c966a2a25)
+
 3 - O sistema irá apresentar a tela "Alteração de Cadastramento como Software House"
 
-4 - Ao lado do campo "Certificado Digital", clique em "Procurar..."
+4 - Ao lado do campo "Certificado Digital", clique em "Escolher Arquivo"
+
+![image](https://github.com/ElginDeveloperCommunity/SAT/assets/19579349/e543adf7-9d4c-417e-9bdc-0135060cd5dd)
 
 5 - Será apresentada uma janela para procurar o arquivo. Na barra de endereço, localizada na parte superior da janela, o usuário pode inserir (colando ou digitando) o local onde o arquivo foi salvo ou navegar até o arquivo utilizando as funções da janela. Selecione o arquivo e clique em “Abrir”.
 
