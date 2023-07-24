@@ -1,6 +1,6 @@
 Atenção todos os Smart SAT possuem o mesmo código de ativação de emergência que é **111165123**
 
-Para alterar o código de ativação do SAT SMART, basta navegar no Elgin tools acessar "**avançar**"
+Para alterar o código de ativação do Smart MFE, basta preencher no Elgin tools conforme print abaixo e clicar em "**Próximo**"
 
 ![image](https://github.com/ElginDeveloperCommunity/SAT/assets/19579349/51c75994-f3dd-4cd5-9714-d0db5f442d40)
 
