@@ -28,3 +28,5 @@ No [Elgin tools](https://github.com/ElginDeveloperCommunity/SAT/blob/master/Elgi
 Note que o LED BLO (ou cadeado no display do Smart) deve ficar aceso (fechado em caso de cadeado) após enviar este comando. Para concluir o processo, pressione o botão RESET que se encontra na parte traseira do equipamento por 60 segundos.
 
 Realizado este processo, seu equipamento retornará ao estado original de fábrica.
+
+`FAQ criada por R.S em 24/07/2023`
