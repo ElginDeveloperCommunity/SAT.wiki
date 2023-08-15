@@ -1,0 +1,28 @@
+Na pasta onde se encontra a DLL, crie um arquivo **log.txt**
+
+Pesquise na barra do Windows por "**Variáveis de ambiente**"
+
+Em "**Variáveis do Sistema**" clique em **NOVO**, e preencha da seguinte forma:
+
+![image](https://github.com/ElginDeveloperCommunity/SAT/assets/19579349/d649a038-3563-4817-9f52-0197ff615d9b)
+
+Variavel: LOG_FILE_SAT       / Valor: caminho do arquivo .txt
+
+Variavel: LOG_LEVEL_SAT   / Valor: Trace
+
+![image](https://github.com/ElginDeveloperCommunity/SAT/assets/19579349/6276bcd4-dc3f-4a02-b0f9-ec0cc712851d)
+
+____________________________________________________________________________________________________________________________________
+
+
+Para gerar o log da dll E1 Impressora no Linux, use o comando abaixo, seguido do caminho que é para ser gerado o arquivo .texto (_lembrando que o caminho nao deve ter espaços_):
+
+export E1_LOG=caminho_da_pasta/nome_do_arquivo.txt
+
+![image](https://github.com/ElginDeveloperCommunity/SAT/assets/19579349/f880503f-14c7-4876-bb71-87f9694747e4)
+
+Obs: 
+
+E1_LOG = Usada para definir o caminho de um arquivo para gravação do log
+
+E1_LOG_PATH = Usada para definir uma pasta para gerar logs separados por dia
