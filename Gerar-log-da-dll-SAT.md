@@ -1,3 +1,5 @@
+WINDOWS
+
 Na pasta onde se encontra a DLL, crie um arquivo **log.txt**
 
 Pesquise na barra do Windows por "**Variáveis de ambiente**"
@@ -12,8 +14,20 @@ Variavel: LOG_LEVEL_SAT   / Valor: Trace
 
 ![image](https://github.com/ElginDeveloperCommunity/SAT/assets/19579349/6276bcd4-dc3f-4a02-b0f9-ec0cc712851d)
 
+
+LINUX
+Cria um arquivo na mesma pasta que se encontra a biblioteca. O nome do arquivo precisa ser **sat-config.ini**. Dentro do arquivo, cole a informação abaixo: 
+
+[Logging]
+# Aceita info, debug e trace
+level = trace
+# Onde escrever o log
+file = /tmp/sat.log
+
+Após criar o arquivo e colar as informações, dê permissão 777 para a biblioteca e o arquivo .ini
 ____________________________________________________________________________________________________________________________________
 
+IMPRESSORA
 
 Para gerar o log da dll E1 Impressora no Linux, use o comando abaixo, seguido do caminho que é para ser gerado o arquivo .texto (_lembrando que o caminho nao deve ter espaços_):
 
