@@ -1,4 +1,4 @@
-WINDOWS
+**WINDOWS**
 
 Na pasta onde se encontra a DLL, crie um arquivo **log.txt**
 
@@ -15,14 +15,21 @@ Variavel: LOG_LEVEL_SAT   / Valor: Trace
 ![image](https://github.com/ElginDeveloperCommunity/SAT/assets/19579349/6276bcd4-dc3f-4a02-b0f9-ec0cc712851d)
 
 
-LINUX
+
+**LINUX**
+
 Cria um arquivo na mesma pasta que se encontra a biblioteca. O nome do arquivo precisa ser **sat-config.ini**. Dentro do arquivo, cole a informação abaixo: 
 
-[Logging]
-# Aceita info, debug e trace
-level = trace
-# Onde escrever o log
-file = /tmp/sat.log
+`[Logging]`
+`# Aceita info, debug e trace`
+`level = trace`
+`# Onde escrever o log`
+`file = /tmp/sat.log`
+
+Ficando da seguinte forma: 
+
+![image](https://github.com/ElginDeveloperCommunity/SAT/assets/19579349/98aa9690-148c-4fd5-a44f-37c30a880a94)
+
 
 Após criar o arquivo e colar as informações, dê permissão 777 para a biblioteca e o arquivo .ini
 ____________________________________________________________________________________________________________________________________
