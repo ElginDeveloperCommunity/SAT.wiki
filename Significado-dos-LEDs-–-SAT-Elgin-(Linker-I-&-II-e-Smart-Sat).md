@@ -10,7 +10,7 @@ Consulte a legenda dos LEDs indicativos dos SAT/MFE Elgin modelos Linker I, Link
 
 ### **Modelo Smart SAT e Smart SAT II**
 
-![image](https://github.com/ElginDeveloperCommunity/MFe/assets/19579349/f281175b-10d7-45a4-a226-de6b0ae8dcee)
+![image](https://github.com/ElginDeveloperCommunity/SAT/assets/19579349/83179620-2d03-4a6c-914b-a8306eea3aea)
 
 
 `FAQ criada em 17/06/23 por R.S`
