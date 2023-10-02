@@ -25,6 +25,7 @@ O primeiro passo para ativar um SAT, é vincular o numero de série dele na SEFA
 
 Contatos: [Felipe](wa.me/5511999560200), [Juliana](wa.me/5511955800001), [Richard](wa.me/5511987622112), [Thais](wa.me/5511999560200)
 
+**ATIVAÇÃO **
 1 - Após o SAT estar vinculado na sefaz, abra o elgin tools, selecione SAT e marque como NÃO ATIVADO. Em seguida, selecione a opção PROXIMO
 
 ![image](https://github.com/ElginDeveloperCommunity/SAT/assets/19579349/8207a5bb-c9ba-4292-a225-7972544dcf14)
@@ -43,7 +44,20 @@ Contatos: [Felipe](wa.me/5511999560200), [Juliana](wa.me/5511955800001), [Richar
 
 ![image](https://github.com/ElginDeveloperCommunity/SAT/assets/19579349/dd56c011-2c5b-4752-9dce-c3cbf0f0f96a)
 
+6 - Caso esteja tudo OK, seu equipamento retornará a mensagem de ATIVADO CORRETAMENTE. Nesse caso é só partir para a vinculação da assinatura. Caso a ativação apresente algum erro, acione um dos contatos passados anteriormente! 
 
+**VINCULAÇÃO DA ASSINATURA**
+1 - Após ativar o seu equipamento, selecione no menu inferior a opção VINCULAÇÃO
+
+![image](https://github.com/ElginDeveloperCommunity/SAT/assets/19579349/a10f7748-47a9-4793-b9a8-3431d58f46b3)
+
+2 - Preencha os dados de acordo com o que foi passado anteriormente e selecione SALVAR
+
+![image](https://github.com/ElginDeveloperCommunity/SAT/assets/19579349/1967766a-9810-4181-8d44-a8f73496d429)
+
+3 - Caso esteja tudo OK, seu equipamento retornará a mensagem de VINCULADO COM SUCESSO. Nesse caso é só partir o passo de testes no equipamento. Caso a vinculação apresente algum erro, acione um dos contatos passados anteriormente! 
+
+## TESTES NO SAT COM O ELGIN TOOLS
 
 
 
