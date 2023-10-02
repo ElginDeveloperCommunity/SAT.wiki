@@ -69,11 +69,21 @@ Contatos: [Felipe](wa.me/5511999560200), [Juliana](wa.me/5511955800001), [Richar
 
 ![image](https://github.com/ElginDeveloperCommunity/SAT/assets/19579349/784c5aa9-8b78-4e08-a942-7e24b2d3d06b)
 
-4 - Ok, agora vamos emitir uma VENDA TESTES com o SAT, utilizando um XML DE TESTES, Caso queira utilizar o mesmo XML, deixarei o 
+4 - Ok, agora vamos emitir uma VENDA TESTES com o SAT, utilizando um XML DE TESTES, Caso queira utilizar o mesmo XML, [Clique Aqui](https://drive.google.com/file/d/15pwkhKimNBYApueTqf_Yzz-AOiX9WQbu/view?usp=sharing)
 
+5 - No elgin tools, selecione a opção Enviar Dados venda, e clique nos 3 pontinhos para importar o arquivo XML
 
+![image](https://github.com/ElginDeveloperCommunity/SAT/assets/19579349/d57d804a-fc4f-405e-adc7-ac4682836eab)
 
+6 - Selecione o arquivo na pasta onde salvou, e clique em ENVIAR 
 
+![image](https://github.com/ElginDeveloperCommunity/SAT/assets/19579349/9e98453d-682a-4d50-bec4-079f4b7a5a07)
+
+7 - Aqui ele emitiu com sucesso, apenas com um alerta sobre o layout de XML que não é o mais atual, porém não interfere na venda
+
+![image](https://github.com/ElginDeveloperCommunity/SAT/assets/19579349/f1f44e5a-c3ce-4153-be6b-136c9f7d276b)
+
+8 - Caso apresente algum erro, você pode extrair o log do SAT e analisar seguindo o passo a passo da FAQ [Extraindo log do SAT](https://github.com/ElginDeveloperCommunity/SAT/wiki/Extraindo-log-do-SAT)
 
 
 
