@@ -23,7 +23,7 @@ Nessa FAQ, veremos os primeiros passos com o SAT de homogação da elgin, como [
 ## ATIVAÇÃO E VINCULAÇÃO DE ASSINATURA
 O primeiro passo para ativar um SAT, é vincular o numero de série dele na SEFAZ. Quando o equipamento é de produção, quem faz a vinculação é o cliente ou a contabilidade, mas quando o equipamento é de homologação, é a fabricante que faz a vinculação na SEFAZ. Nesses casos, basta acionar um dos contatos abaixo no Whatsapp, informar o modelo e o numero de série e solicitar a vinculação do SAT.
 
-Contatos: [Felipe](wa.me/5511999560200), [Juliana](wa.me/5511955800001), [Richard](wa.me/5511987622112), [Thais](wa.me/5511999560200)
+Contatos: Felipe: (11) 99956-0200, Juliana: (11) 95580-0001), Richard: (11) 98762-2112) e Thais: (11) 99956-0200
 
 **ATIVAÇÃO**
 
