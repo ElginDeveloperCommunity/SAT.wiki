@@ -59,6 +59,18 @@ Contatos: [Felipe](wa.me/5511999560200), [Juliana](wa.me/5511955800001), [Richar
 
 ## TESTES NO SAT COM O ELGIN TOOLS
 
+1 - Como acabou de ativar o seu SAT, feche o elgin tools e abra-o novamente para agora acessa-lo como SAT ativado
+
+2 - Para isso, selecione SAT, marque SIM sobre o questionamento de ativação e clique em PROXIMO
+
+![image](https://github.com/ElginDeveloperCommunity/SAT/assets/19579349/7bb6dc19-c762-43a1-a814-a5dc493b0668)
+
+3 - Digite o código de ativação escolhido para o SAT e clique em ENTRAR
+
+![image](https://github.com/ElginDeveloperCommunity/SAT/assets/19579349/784c5aa9-8b78-4e08-a942-7e24b2d3d06b)
+
+4 - Ok, agora vamos emitir uma VENDA TESTES com o SAT, utilizando um XML DE TESTES, Caso queira utilizar o mesmo XML, deixarei o 
+
 
 
 
