@@ -23,11 +23,27 @@ Nessa FAQ, veremos os primeiros passos com o SAT de homogação da elgin, como i
 ## ATIVAÇÃO E VINCULAÇÃO DE ASSINATURA
 O primeiro passo para ativar um SAT, é vincular o numero de série dele na SEFAZ. Quando o equipamento é de produção, quem faz a vinculação é o cliente ou a contabilidade, mas quando o equipamento é de homologação, é a fabricante que faz a vinculação na SEFAZ. Nesses casos, basta acionar um dos contatos abaixo no Whatsapp, informar o modelo e o numero de série e solicitar a vinculação do SAT.
 
+Contatos: [Felipe](wa.me/5511999560200), [Juliana](wa.me/5511955800001), [Richard](wa.me/5511987622112), [Thais](wa.me/5511999560200)
+
 1 - Após o SAT estar vinculado na sefaz, abra o elgin tools, selecione SAT e marque como NÃO ATIVADO. Em seguida, selecione a opção PROXIMO
 
 ![image](https://github.com/ElginDeveloperCommunity/SAT/assets/19579349/8207a5bb-c9ba-4292-a225-7972544dcf14)
 
-2 - 
+2 - Após comunicar, o SAT irá subir algumas informações na tela, como status, se esta ou não conectado a rede, e se tem atualizações pendentes. A informação principal é o de rede, onde mostra se tem ou não um cabo de rede conectado a ele (não necessariamente indica que ele esta conectando com a SEFAZ, pois isso depende das portas de redes 80 e 443 TCP e 123 UDP estarem liberadas no firewall e no roteador
+
+![image](https://github.com/ElginDeveloperCommunity/SAT/assets/19579349/ccdf4355-e3d0-4143-9a75-4cefe58f2215)
+
+3 - Caso a rede esteja liberada para comunicação, selecione a opção ATIVAÇÃO no menu INFERIOR, e em seguida preencha os dados para ativação. 
+
+![image](https://github.com/ElginDeveloperCommunity/SAT/assets/19579349/315474dc-9d7e-4505-bc37-76057182da53)
+
+4 - Os dados para ativação e vinculação da assinatura de SATs de homologação [estão aqui!](https://github.com/ElginDeveloperCommunity/SAT/blob/master/Elgin/SMART%20SAT/Ativador/ELGIN_Dados%20para%20ativa%C3%A7%C3%A3o%20e%20uso%20em%20Homologa%C3%A7%C3%A3o.txt)
+
+5 - Após clicar em ATIVAÇÃO, preencha os dados (dados no link acima) e clique em ATIVAR. Por padrão, usamos o código 123456789 para ativar o SAT
+
+![image](https://github.com/ElginDeveloperCommunity/SAT/assets/19579349/dd56c011-2c5b-4752-9dce-c3cbf0f0f96a)
+
+
 
 
 
