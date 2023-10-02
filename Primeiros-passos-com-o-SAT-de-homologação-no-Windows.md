@@ -25,7 +25,8 @@ O primeiro passo para ativar um SAT, é vincular o numero de série dele na SEFA
 
 Contatos: [Felipe](wa.me/5511999560200), [Juliana](wa.me/5511955800001), [Richard](wa.me/5511987622112), [Thais](wa.me/5511999560200)
 
-**ATIVAÇÃO **
+**ATIVAÇÃO**
+
 1 - Após o SAT estar vinculado na sefaz, abra o elgin tools, selecione SAT e marque como NÃO ATIVADO. Em seguida, selecione a opção PROXIMO
 
 ![image](https://github.com/ElginDeveloperCommunity/SAT/assets/19579349/8207a5bb-c9ba-4292-a225-7972544dcf14)
@@ -46,7 +47,9 @@ Contatos: [Felipe](wa.me/5511999560200), [Juliana](wa.me/5511955800001), [Richar
 
 6 - Caso esteja tudo OK, seu equipamento retornará a mensagem de ATIVADO CORRETAMENTE. Nesse caso é só partir para a vinculação da assinatura. Caso a ativação apresente algum erro, acione um dos contatos passados anteriormente! 
 
+
 **VINCULAÇÃO DA ASSINATURA**
+
 1 - Após ativar o seu equipamento, selecione no menu inferior a opção VINCULAÇÃO
 
 ![image](https://github.com/ElginDeveloperCommunity/SAT/assets/19579349/a10f7748-47a9-4793-b9a8-3431d58f46b3)
@@ -91,3 +94,7 @@ Abaixo temos a documentação do SAT para que possa usa-la na integração com o
 * Documentação da dll: https://elgindevelopercommunity.github.io/group__g2.html#gad4a90343e6150d00b8f80a35e105ff4c
 * Exemplos: https://github.com/ElginDeveloperCommunity/SAT/tree/master/Elgin/SMART%20SAT/Exemplo/C%23
 * Pagina geral de SAT no github: https://github.com/ElginDeveloperCommunity/SAT/tree/master/Elgin/SMART%20SAT
+
+
+
+`FAQ criada em 02/10/23 por R.S`
