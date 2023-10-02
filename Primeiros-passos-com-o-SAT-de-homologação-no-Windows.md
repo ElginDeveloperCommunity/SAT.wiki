@@ -65,7 +65,7 @@ Contatos: [Felipe](wa.me/5511999560200), [Juliana](wa.me/5511955800001), [Richar
 
 ![image](https://github.com/ElginDeveloperCommunity/SAT/assets/19579349/7bb6dc19-c762-43a1-a814-a5dc493b0668)
 
-3 - Digite o código de ativação escolhido para o SAT e clique em ENTRAR
+3 - Digite o código de ativação escolhido para o SAT e clique em ENTRAR. Caso não lembre o código, faça o reset acompanhando o passo a passo de [Trocar código de ativação](https://github.com/ElginDeveloperCommunity/SAT/wiki/Smart-SAT-%E2%80%90-Trocar-c%C3%B3digo-de-ativa%C3%A7%C3%A3o)
 
 ![image](https://github.com/ElginDeveloperCommunity/SAT/assets/19579349/784c5aa9-8b78-4e08-a942-7e24b2d3d06b)
 
@@ -79,11 +79,15 @@ Contatos: [Felipe](wa.me/5511999560200), [Juliana](wa.me/5511955800001), [Richar
 
 ![image](https://github.com/ElginDeveloperCommunity/SAT/assets/19579349/9e98453d-682a-4d50-bec4-079f4b7a5a07)
 
-7 - Aqui ele emitiu com sucesso, apenas com um alerta sobre o layout de XML que não é o mais atual, porém não interfere na venda
+7 - Aqui ele emitiu com sucesso, apenas com um alerta sobre o layout de XML que não é o mais atual, porém não interfere na venda. isso significa que seu equipamento esta pronto para realizar vendas TESTES pelo PDV, basta fazer a integração usando a documentação do proximo topico.
 
 ![image](https://github.com/ElginDeveloperCommunity/SAT/assets/19579349/f1f44e5a-c3ce-4153-be6b-136c9f7d276b)
 
 8 - Caso apresente algum erro, você pode extrair o log do SAT e analisar seguindo o passo a passo da FAQ [Extraindo log do SAT](https://github.com/ElginDeveloperCommunity/SAT/wiki/Extraindo-log-do-SAT)
 
+## DOCUMENTAÇÃO
+Abaixo temos a documentação do SAT para que possa usa-la na integração com o seu PDV
 
-
+* Documentação da dll: https://elgindevelopercommunity.github.io/group__g2.html#gad4a90343e6150d00b8f80a35e105ff4c
+* Exemplos: https://github.com/ElginDeveloperCommunity/SAT/tree/master/Elgin/SMART%20SAT/Exemplo/C%23
+* Pagina geral de SAT no github: https://github.com/ElginDeveloperCommunity/SAT/tree/master/Elgin/SMART%20SAT
