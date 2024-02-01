@@ -19,7 +19,7 @@ Como identificar?
 
 
 
-**<ins>DLL Antiga:</ins>** O SAT aparece no gerenciador de dispositivos em "Dispositivos de Barramento Serial Universal" como _"Gadget Serial v2.4"._
+**<ins>DLL Nova:</ins>** O SAT aparece no gerenciador de dispositivos em "Dispositivos de Barramento Serial Universal" como _"Gadget Serial v2.4"._
 
 ![image](https://user-images.githubusercontent.com/78883867/215756371-7acc77ca-895d-4d22-8abc-b9314c9e7c68.png)
 
