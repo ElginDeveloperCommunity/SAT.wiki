@@ -25,7 +25,7 @@ Como identificar?
 
 
 ### Identifiquei, e agora? 
-Se o seu SAT esta com a DLL antiga, siga para o **passo 3**. Caso esteja com a DDD nova, pule para o **passo 4**.   
+Se o seu SAT esta com a DLL antiga, siga para o **passo 3**. Caso esteja com a DLL nova, avance para o **passo 4**.   
 
 
 ## Passo 3
