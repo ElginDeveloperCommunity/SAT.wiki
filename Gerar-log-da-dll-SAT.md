@@ -4,15 +4,24 @@ Na pasta onde se encontra a DLL, crie um arquivo **log.txt**
 
 Pesquise na barra do Windows por "**Variáveis de ambiente**"
 
-Em "**Variáveis do Sistema**" clique em **NOVO**, e preencha da seguinte forma:
+Em "**Variáveis de usuario para... **" clique em **NOVO**, e preencha da seguinte forma:
 
-![image](https://github.com/ElginDeveloperCommunity/SAT/assets/19579349/d649a038-3563-4817-9f52-0197ff615d9b)
+Primeiro, para criar o nível do log...
+
+![image](https://github.com/user-attachments/assets/82d2dd60-0c33-494c-9c95-4412e6a8fccb)
+
+Agora, para indicar o caminho do LOG
+
+![image](https://github.com/user-attachments/assets/883f0bd4-7446-4aca-9a0d-59bf48862884)
+
 
 Variavel: LOG_FILE_SAT       / Valor: caminho do arquivo .txt
 
 Variavel: LOG_LEVEL_SAT   / Valor: Trace
 
-![image](https://github.com/ElginDeveloperCommunity/SAT/assets/19579349/6276bcd4-dc3f-4a02-b0f9-ec0cc712851d)
+![image](https://github.com/user-attachments/assets/03aa8d77-3e9f-47d2-917b-edc9a82e471b)
+
+
 
 
 
