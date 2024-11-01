@@ -2,11 +2,11 @@ Nessa FAQ, veremos os primeiros passos com o SAT de homogação da elgin, como [
 
 ## INSTALAÇÃO DO SAT
 1 - Para instalação, precisa acessar o nosso github e baixar o driver do SAT e o nosso software de testes elgin tools
-2 - Você deve [instalar o driver](https://github.com/ElginDeveloperCommunity/SAT/tree/master/Elgin/SMART%20SAT/Drivers) de acordo com a versão do seu sistema (x86 ou x64)
+2 - Você deve [instalar o driver](https://github.com/ElginDeveloperCommunity/SAT/tree/master/Elgin/SMART%20SAT/Drivers) de acordo com a versão do seu sistema de venda (x86 ou x64)
 
 ![image](https://github.com/ElginDeveloperCommunity/SAT/assets/19579349/e8b4d261-75ef-466d-aed6-e15911bdab42)
 
-3 - Em seguida, copie a dllsat.dll da pasta C:\Program Files (x86)\satelgin 8.0.2\lib (ou C:\Program Files\satelgin 8.0.2\lib) e cole na pasta da sua aplicação. 
+3 - Em seguida, copie a dllsat.dll da pasta C:\Program Files (x86)\satelgin 8.2.0\lib (ou C:\Program Files\satelgin 8.2.0\lib) e cole na pasta da sua aplicação. 
 
 ![image](https://github.com/ElginDeveloperCommunity/SAT/assets/19579349/d775aff8-d0b6-45be-9f1e-26e501a1aa21)
 
